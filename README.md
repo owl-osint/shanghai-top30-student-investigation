@@ -14,6 +14,7 @@
 - [2024—2025年度上海市“新时代好少年”公示名单](top30-student-award.md)
 - [滕君乐公开履历与报道](teng-junle-profile.md)
 - [康健秋公开履历与研究记录](kang-jianqiu-profile.md)
+- [张宁公开履历与昆虫教育记录](zhang-ning-profile.md)
 - [康健秋 ORCID 错误归属：三篇论文证据时间线](evidence/kang-jianqiu-orcid-timeline.md)
 
 ## 当前结论摘要
