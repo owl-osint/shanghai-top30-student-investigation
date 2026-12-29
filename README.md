@@ -11,6 +11,7 @@
 
 ## 文件索引
 
+- [2024—2025年度上海市“新时代好少年”公示名单](top30-student-award.md)
 - [康健秋 ORCID 错误归属：三篇论文证据时间线](evidence/kang-jianqiu-orcid-timeline.md)
 
 ## 当前结论摘要
