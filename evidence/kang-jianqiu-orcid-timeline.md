@@ -28,6 +28,21 @@
 - 首篇 Zootaxa 发表至 ICE 勘误：共 265 天。
 - 首篇 Zootaxa 发表至本次复查：共 274 天，Zootaxa 与 WSR 仍未见同步勘误。
 
+## 正确 ORCID 关联论文复查（2026-12-29）
+
+对 `0000-0002-0685-562X` 的公开关联记录复查结果如下：
+
+| 关联层级 | 结果 |
+|---|---|
+| ORCID 档案 `Works` | **0 项**。Public API `/works` 返回空 `group`；档案也没有公开单位、教育经历或其他活动记录。 |
+| Crossref 作者 ORCID 元数据 | **0 项**。以该 ORCID 过滤 Crossref works，`total-results` 为 0。 |
+| DataCite | **0 项**。 |
+| Europe PMC | **0 项**。 |
+| OpenAlex 作者记录 | 未找到以该 ORCID 建立的作者档案。 |
+| 通过正式勘误关联 | **1 篇**：The Indochina Entomologist 2(33):347–355。2026-12-20 的勘误把康健秋 ORCID 更正为该号码，但这不等于 ORCID 档案或 Crossref 元数据已经同步收录该论文。 |
+
+因此，若“关联论文”指 ORCID 档案内已经列出的 Works，答案是**没有**。若指出版记录中经勘误确认应归于该 ORCID 的论文，目前只有 ICE 王柄脉锦斑蛾论文一篇。Zootaxa 与 Well-Being Sciences Review 两篇仍在作者信息中显示韩红香的 ORCID，尚未通过勘误与康健秋正确 ORCID 建立公开关联。
+
 ## 原始来源
 
 1. Zootaxa 文章页：https://mapress.com/zt/article/view/zootaxa.5785.2.8  
